@@ -1,0 +1,25 @@
+# Personal Instagram data, never commit
+data/raw/
+data/cache/
+src/generated/
+public/data/
+*.zip
+**/instagram-*-20[0-9][0-9]-*/
+**/your_instagram_activity/
+**/personal_information/
+**/connections/
+**/logged_information/
+**/security_and_login_information/
+**/ads_information/
+**/messages/inbox/
+# Personal config (real usernames), never commit
+config/*.local.json
+# Secrets / env (none needed now, but keep safe)
+.env
+.env.*
+!.env.example
+# Standard
+node_modules/
+dist/
+.DS_Store
+.claude/settings.local.json

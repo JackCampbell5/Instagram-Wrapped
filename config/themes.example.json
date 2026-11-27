@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to config/themes.local.json (gitignored) and replace with real handles. Example names are fake.",
+  "circles": {
+    "School": ["cactus_whisperer"],
+    "Theatre": ["sir_loafs_a_lot"],
+    "Family": [],
+    "Work": []
+  },
+  "milestones": ["moved", "graduated", "new job", "anniversary", "first day", "opening night"]
+}

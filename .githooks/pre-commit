@@ -1,0 +1,4 @@
+#!/bin/sh
+# Scrollback privacy guard: blocks commits that could leak personal Instagram data.
+# Enable with: git config core.hooksPath .githooks
+exec node "$(git rev-parse --show-toplevel)/.githooks/pre-commit.mjs"
